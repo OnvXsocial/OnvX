@@ -1,4 +1,4 @@
-# OnvX# OnvX
+# OnvX#
 
 Official repository for the OnvX project.
 
